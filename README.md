@@ -5,6 +5,8 @@ Traducción al castellano de **Pokémon Factory Adventure v3.2**, el hack de Pok
 
 ## Versión
 
+- **v0.2** · correcciones: tipos y menú del PC traducidos, MT/MO en vez de TM/HM, cartel GIM, descripciones de
+  la Pokédex y frases de combate que se salían del recuadro, cortes de línea más naturales en cientos de diálogos.
 - **v0.1** · primera versión: diálogos, menús, Pokédex (en metros y kilos), créditos y textos de sistema en
   castellano, con los nombres y textos oficiales de la Edición Roja española de 1999.
 
@@ -12,7 +14,7 @@ Traducción al castellano de **Pokémon Factory Adventure v3.2**, el hack de Pok
 
 1. Consigue tu propia ROM de **Pokémon - Red Version (USA, Europe) (SGB Enhanced)** (CRC32 `9F7FDD53`).
 2. Aplica el parche `.bps` con un parcheador BPS (por ejemplo, Floating IPS o Rom Patcher JS).
-3. El resultado es la ROM traducida (CRC32 `03A2EB2D`).
+3. El resultado es la ROM traducida (CRC32 `EAEA7B85`).
 
 No se distribuyen ROMs: solo el parche.
 
